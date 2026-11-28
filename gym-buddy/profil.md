@@ -25,3 +25,5 @@
 - NE hip thrust / glute bridge → zamjena: rumunsko mrtvo dizanje s bučicama
 - NE iskoraci / bugarski split čučanj (pada, nema balans) → zamjena: goblet čučanj, leg press, leg extension; izbjegavati vježbe na jednoj nozi
 - Dan 5 (Noge + core) je izmijenjen u skladu s ovim
+- POST do Božića (7.1.2027): bez mesa, mlijeka, jaja, whey-a, skute, jogurta; ishrana samo posna. Protein cilj u postu ~120–140 g (tofu, pasulj, leblebije, orasi, sjemenke, posni proteinski prah ako ima)
+- NE voli sočivo — nikad ga ne predlagati
