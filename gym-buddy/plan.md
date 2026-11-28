@@ -47,8 +47,8 @@ Trčanje: lagano, 20–30 min, poslije treninga (noge su od jučer, pa tempo mir
 | Vježba | Serije × pon. | Pauza |
 |---|---|---|
 | Leg press ili prednji čučanj | 4 × 8–10 | 2 min |
-| Hip thrust ili glute bridge | 3 × 8–12 | 2 min |
-| Iskoraci u hodu (bučice) | 3 × 10 po nozi | 90 s |
+| Rumunsko mrtvo dizanje (bučice) | 3 × 8–12 | 2 min |
+| Goblet čučanj (jedna bučica) | 3 × 10–12 | 90 s |
 | Leg extension | 3 × 12–15 | 60 s |
 | Skok na prste (listovi) | 3 × 15 | 60 s |
 | Plank | 3 × 40–60 s | 45 s |
