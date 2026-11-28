@@ -28,3 +28,4 @@
 - POST do Božića (7.1.2027): bez mesa, mlijeka, jaja, whey-a, skute, jogurta; ishrana samo posna. Protein cilj u postu ~120–140 g (tofu, pasulj, leblebije, orasi, sjemenke, posni proteinski prah ako ima)
 - NE voli sočivo — nikad ga ne predlagati
 - NE voli pasulj — nikad ga ne predlagati (ni sočivo)
+- Umjesto tofua voli posni sir (biljni). NAPOMENA: biljni sir ima gotovo 0–2 g proteina na 100 g, pa ga ne računati kao izvor proteina
