@@ -43,5 +43,18 @@ Bez trčanja danas i sutra ujutru.
 | Face pull | 3 × 15 | 60 s |
 Trčanje: lagano, 20–30 min, poslije treninga (noge su od jučer, pa tempo mirniji).
 
+## Dan 5: Noge + core — 28.11.
+| Vježba | Serije × pon. | Pauza |
+|---|---|---|
+| Leg press ili prednji čučanj | 4 × 8–10 | 2 min |
+| Hip thrust ili glute bridge | 3 × 8–12 | 2 min |
+| Iskoraci u hodu (bučice) | 3 × 10 po nozi | 90 s |
+| Leg extension | 3 × 12–15 | 60 s |
+| Skok na prste (listovi) | 3 × 15 | 60 s |
+| Plank | 3 × 40–60 s | 45 s |
+| Podizanje nogu u visu ili ležeći | 3 × 10–15 | 45 s |
+| Ruski twist ili pallof press | 3 × 12 po strani | 45 s |
+Lakše nego Dan 3 (volumen, ne maksimum). Bez trčanja.
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
