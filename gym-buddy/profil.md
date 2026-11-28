@@ -20,3 +20,8 @@
 - Potvrditi da nema alergija i hrane koju ne jede
 - Obim struka (za procjenu masti) i kad će se vagati
 - Dvije sedmice kasnije: težina + struk → korekcija kalorija
+
+## Moje izmjene i preferencije (OBAVEZNO poštovati u svim planovima)
+- NE hip thrust / glute bridge → zamjena: rumunsko mrtvo dizanje s bučicama
+- NE iskoraci / bugarski split čučanj (pada, nema balans) → zamjena: goblet čučanj, leg press, leg extension; izbjegavati vježbe na jednoj nozi
+- Dan 5 (Noge + core) je izmijenjen u skladu s ovim
