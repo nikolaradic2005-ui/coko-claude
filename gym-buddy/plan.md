@@ -56,5 +56,15 @@ Trčanje: lagano, 20–30 min, poslije treninga (noge su od jučer, pa tempo mir
 | Ruski twist ili pallof press | 3 × 12 po strani | 45 s |
 Lakše nego Dan 3 (volumen, ne maksimum). Bez trčanja.
 
+## Sedmica 2, Dan 1: Push — 30.11.
+| Vježba | Serije × pon. | Pauza |
+|---|---|---|
+| Bench press (šipka) | 4 × 6–8 (+2.5 kg ako je prošli put išlo 8 čistih) | 2–3 min |
+| Kosi bench (bučice) | 3 × 8–10 | 2 min |
+| Potisak iznad glave (bučice) | 3 × 8–10 | 2 min |
+| Sklekovi sa bučicama ili dips na spravi | 3 × do 2 u rezervi | 90 s |
+| Bočno podizanje | 3 × 12–15 | 60–90 s |
+| Triceps na sajli | 3 × 10–12 | 60–90 s |
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
