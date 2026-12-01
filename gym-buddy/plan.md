@@ -66,5 +66,16 @@ Lakše nego Dan 3 (volumen, ne maksimum). Bez trčanja.
 | Bočno podizanje | 3 × 12–15 | 60–90 s |
 | Triceps na sajli | 3 × 10–12 | 60–90 s |
 
+## Sedmica 2, Dan 2: Pull + lagano trčanje — 1.12.
+| Vježba | Serije × pon. | Pauza |
+|---|---|---|
+| Zgibovi ili lat pulldown | 4 × 6–10 | 2–3 min |
+| Veslanje šipkom ili bučicom | 4 × 8–10 | 2 min |
+| Veslanje na sajli (sjedeći, uski hvat) | 3 × 10–12 | 90 s |
+| Pullover na sajli ili bučicom | 3 × 10–12 | 90 s |
+| Face pull | 3 × 12–15 | 60 s |
+| Biceps pregib (bučice ili šipka) | 3 × 10–12 | 60–90 s |
+Trčanje: lagano 20–30 min poslije treninga.
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
