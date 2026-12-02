@@ -77,5 +77,16 @@ Lakše nego Dan 3 (volumen, ne maksimum). Bez trčanja.
 | Biceps pregib (bučice ili šipka) | 3 × 10–12 | 60–90 s |
 Trčanje: lagano 20–30 min poslije treninga.
 
+## Sedmica 2, Dan 3: Noge — 2.12.
+| Vježba | Serije × pon. | Pauza |
+|---|---|---|
+| Čučanj (šipka) ili leg press | 4 × 6–8 | 2–3 min |
+| Rumunsko mrtvo dizanje | 3 × 8–10 | 2 min |
+| Goblet čučanj (bučica) | 3 × 10–12 | 90 s |
+| Leg curl | 3 × 10–12 | 60–90 s |
+| Leg extension | 3 × 12–15 | 60 s |
+| Skok na prste (listovi) | 4 × 12–15 | 60 s |
+Bez trčanja (danas i sutra ujutru). Bez iskoraka i vježbi na jednoj nozi.
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
