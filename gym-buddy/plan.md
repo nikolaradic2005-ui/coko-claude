@@ -88,5 +88,17 @@ Trčanje: lagano 20–30 min poslije treninga.
 | Skok na prste (listovi) | 4 × 12–15 | 60 s |
 Bez trčanja (danas i sutra ujutru). Bez iskoraka i vježbi na jednoj nozi.
 
+## Sedmica 2, Dan 4: Gornji dio (varijacije) — 3.12.
+| Vježba | Serije × pon. | Pauza |
+|---|---|---|
+| Potisak na ravnoj klupi bučicama (neutralan hvat) | 4 × 8–10 | 2 min |
+| Veslanje na T-baru ili Hammer sprava | 4 × 8–10 | 2 min |
+| Arnold press (bučice) | 3 × 10–12 | 90 s |
+| Lat pulldown uskim hvatom (V-ručka) | 3 × 10–12 | 90 s |
+| Cable fly (sajle, odozgo prema dolje) | 3 × 12–15 | 60 s |
+| Superset: hammer pregib + triceps French press (bučica) | 3 × 10–12 | 90 s |
+| Reverse fly (zadnja ramena, bučice ili sprava) | 3 × 15 | 60 s |
+Trčanje: lagano 20–30 min poslije treninga.
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
