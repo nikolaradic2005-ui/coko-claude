@@ -100,5 +100,18 @@ Bez trčanja (danas i sutra ujutru). Bez iskoraka i vježbi na jednoj nozi.
 | Reverse fly (zadnja ramena, bučice ili sprava) | 3 × 15 | 60 s |
 Trčanje: lagano 20–30 min poslije treninga.
 
+## Sedmica 2, Dan 5: Noge + core (varijacije) — 4.12.
+| Vježba | Serije × pon. | Pauza |
+|---|---|---|
+| Hack čučanj ili leg press (široki stav) | 4 × 8–10 | 2 min |
+| Back extension (hiperekstenzija) sa bučicom | 3 × 10–12 | 90 s |
+| Sumo goblet čučanj (bučica) | 3 × 10–12 | 90 s |
+| Sjedeći leg curl | 3 × 12–15 | 60 s |
+| Sjedeći listovi (calf raise) | 3 × 15 | 60 s |
+| Cable crunch (sajla, klečeći) | 3 × 12–15 | 45 s |
+| Dead bug | 3 × 10 po strani | 45 s |
+| Bočni plank | 3 × 30–45 s po strani | 45 s |
+Bez trčanja. Bez iskoraka, hip thrusta i jednonožnih vježbi.
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
