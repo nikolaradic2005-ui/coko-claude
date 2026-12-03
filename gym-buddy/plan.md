@@ -95,7 +95,7 @@ Bez trčanja (danas i sutra ujutru). Bez iskoraka i vježbi na jednoj nozi.
 | Veslanje na T-baru ili Hammer sprava | 4 × 8–10 | 2 min |
 | Arnold press (bučice) | 3 × 10–12 | 90 s |
 | Lat pulldown uskim hvatom (V-ručka) | 3 × 10–12 | 90 s |
-| Cable fly (sajle, odozgo prema dolje) | 3 × 12–15 | 60 s |
+| Cable fly (sajle) ILI rezerva: fly bučicama na klupi / pec deck | 3 × 12–15 | 60 s |
 | Superset: hammer pregib + triceps French press (bučica) | 3 × 10–12 | 90 s |
 | Reverse fly (zadnja ramena, bučice ili sprava) | 3 × 15 | 60 s |
 Trčanje: lagano 20–30 min poslije treninga.

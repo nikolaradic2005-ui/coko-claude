@@ -30,3 +30,4 @@
 - NE voli pasulj — nikad ga ne predlagati (ni sočivo)
 - Umjesto tofua voli posni sir (biljni). NAPOMENA: biljni sir ima gotovo 0–2 g proteina na 100 g, pa ga ne računati kao izvor proteina
 - VARIJACIJA: vježbe ne smiju biti monotone. Od 3.12.2026 svaki trening mijenjaj vježbe (druga varijanta istog pokreta: bučice/šipka/sajla/sprava, drugi hvat/ugao). Glavni obrasci pokreta ostaju, ali ne ponavljati iste vježbe iz prethodne sedmice. Poštuj i ostala ograničenja (bez iskoraka, hip thrusta, pasulja, sočiva)
+- Teretana zna biti puna u 12h (sajle zauzete): uz svaku vježbu na sajli/spravi uvijek dati rezervnu varijantu sa bučicama ili slobodnim tegovima
