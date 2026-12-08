@@ -1,4 +1,5 @@
 # Dnevnik (najnoviji na vrhu)
+Format unosa: `vježba: težina×ponavljanja@RIR` po seriji, uz težinu ujutru, struk, san, umor 1–10 i napomene (npr. "nosio gajbe"). Progresija se računa samo iz ovih brojeva.
 
 ## 30.11.2026 — Sedmica 2, Dan 1 Push
 - Trening završen (kilaže, osjećaj i san još nisu javljeni)
