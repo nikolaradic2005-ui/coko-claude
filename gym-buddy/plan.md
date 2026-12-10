@@ -113,5 +113,18 @@ Trčanje: lagano 20–30 min poslije treninga.
 | Bočni plank | 3 × 30–45 s po strani | 45 s |
 Bez trčanja. Bez iskoraka, hip thrusta i jednonožnih vježbi.
 
+## Sedmica 3, Gornji dio — 10.12.
+| Vježba (mišić) | Serije × pon. | RIR | Pauza |
+|---|---|---|---|
+| Kosi potisak šipkom/Smith (grudi) | 3 × 6–10 | 2 | 2–3 min |
+| Veslanje bučicom uz kosu klupu, grudi na jastuku (leđa) | 3 × 8–12 | 2 | 2 min |
+| Lat pulldown široki hvat (leđa) | 3 × 8–12 | 1–2 | 2 min |
+| Potisak iznad glave na spravi (ramena) | 2 × 8–12 | 2 | 2 min |
+| Bočno podizanje (ramena) | 3 × 12–20 | 1 | 60–90 s |
+| Face pull (zadnja ramena) | 3 × 12–20 | 1 | 60 s |
+| Preacher pregib (biceps) | 2 × 10–15 | 1 | 90 s |
+| Triceps pressdown, uže (triceps) | 2 × 10–15 | 1 | 90 s |
+Progresija: double progression, povećaj težinu tek kad su sve serije na gornjoj granici uz ciljni RIR.
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
