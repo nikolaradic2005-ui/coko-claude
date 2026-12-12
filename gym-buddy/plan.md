@@ -126,5 +126,17 @@ Bez trčanja. Bez iskoraka, hip thrusta i jednonožnih vježbi.
 | Triceps pressdown, uže (triceps) | 2 × 10–15 | 1 | 90 s |
 Progresija: double progression, povećaj težinu tek kad su sve serije na gornjoj granici uz ciljni RIR.
 
+## Sedmica 3, Noge + core — 12.12.
+| Vježba (mišić) | Serije × pon. | RIR | Pauza |
+|---|---|---|---|
+| Smith čučanj, stopala malo ispred (kvadriceps) | 3 × 6–10 | 2 | 2–3 min |
+| Rumunsko mrtvo dizanje, bučice (zadnja loža) | 3 × 8–10 | 2 | 2 min |
+| Lying leg curl (zadnja loža) | 3 × 10–15 | 1 | 90 s |
+| Leg extension (kvadriceps) | 2 × 12–15 | 1 | 60 s |
+| Stojeći calf raise (listovi) | 3 × 10–15 | 1 | 60 s |
+| Podizanje nogu ležeći (core) | 3 × 10–15 | 2 | 45 s |
+| Pallof press (core) | 2 × 12 po strani | 2 | 45 s |
+Ako si nosio gajbe ili si umoran: izbaci rumunsko, serije -1 po vježbi, RIR 3.
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
