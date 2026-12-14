@@ -1,6 +1,9 @@
 # Dnevnik (najnoviji na vrhu)
 Format unosa: `vježba: težina×ponavljanja@RIR` po seriji, uz težinu ujutru, struk, san, umor 1–10 i napomene (npr. "nosio gajbe"). Progresija se računa samo iz ovih brojeva.
 
+## 14.12.2026 — Hrana (dio dana, procjena)
+- Parče porodične pice (bez priloga), proteinska čokoladica, 2 kutlače krompir čorbe: ~600–700 kcal, ~30–35 g proteina (grubo; broj parčadi i etiketa čokoladice nisu potvrđeni)
+
 ## 30.11.2026 — Sedmica 2, Dan 1 Push
 - Trening završen (kilaže, osjećaj i san još nisu javljeni)
 
