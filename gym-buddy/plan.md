@@ -138,5 +138,15 @@ Progresija: double progression, povećaj težinu tek kad su sve serije na gornjo
 | Pallof press (core) | 2 × 12 po strani | 2 | 45 s |
 Ako si nosio gajbe ili si umoran: izbaci rumunsko, serije -1 po vježbi, RIR 3.
 
+## Sedmica 4, Push — 14.12.
+| Vježba (mišić) | Serije × pon. | RIR | Pauza |
+|---|---|---|---|
+| Ravni potisak bučicama (grudi) | 3 × 6–10 | 2 | 2–3 min |
+| Kosi potisak na spravi (grudi) | 3 × 8–12 | 1–2 | 2 min |
+| Pec deck ili fly bučicama (grudi) | 2 × 12–15 | 1 | 90 s |
+| Potisak bučicama, klupa 70° (ramena) | 2 × 8–12 | 2 | 2 min |
+| Bočno podizanje na sajli (ramena) | 3 × 12–20 | 1 | 60–90 s |
+| Overhead ekstenzija za triceps (triceps) | 3 × 10–15 | 1 | 90 s |
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
