@@ -148,5 +148,14 @@ Ako si nosio gajbe ili si umoran: izbaci rumunsko, serije -1 po vježbi, RIR 3.
 | Bočno podizanje na sajli (ramena) | 3 × 12–20 | 1 | 60–90 s |
 | Overhead ekstenzija za triceps (triceps) | 3 × 10–15 | 1 | 90 s |
 
+## Sedmica 4, Pull (skraćeni, malo hrane tog dana) — 14.12.
+| Vježba (mišić) | Serije × pon. | RIR | Pauza |
+|---|---|---|---|
+| Lat pulldown, uski V-hvat (leđa) | 3 × 8–12 | 3 | 2 min |
+| Veslanje na T-baru ili Hammer (leđa) | 3 × 8–12 | 3 | 2 min |
+| Veslanje na sajli, sjedeći (leđa) | 2 × 10–12 | 2–3 | 90 s |
+| Reverse fly (zadnja ramena) | 2 × 12–20 | 2 | 60 s |
+| Incline pregib bučicama (biceps) | 2 × 10–15 | 2 | 90 s |
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
