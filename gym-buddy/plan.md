@@ -162,7 +162,7 @@ Ako si nosio gajbe ili si umoran: izbaci rumunsko, serije -1 po vježbi, RIR 3.
 |---|---|---|---|
 | Kosi potisak bučicama, klupa 30° (grudi) | 3 × 8–12 | 2 | 2 min |
 | Lat pulldown, supinirani hvat (leđa) | 3 × 8–12 | 2 | 2 min |
-| Veslanje na Hammer spravi ili sajli (leđa) | 3 × 8–12 | 2 | 2 min |
+| Veslanje na sajli (sjedeći) ili bučicom uz kosu klupu (leđa) | 3 × 8–12 | 2 | 2 min |
 | Arnold press (ramena) | 2 × 8–12 | 2 | 2 min |
 | Bočno podizanje jednom rukom uz sajlu (ramena) | 3 × 12–20 | 1 | 60 s |
 | Reverse fly (zadnja ramena) | 2 × 12–20 | 1 | 60 s |
