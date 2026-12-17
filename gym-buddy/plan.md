@@ -157,5 +157,17 @@ Ako si nosio gajbe ili si umoran: izbaci rumunsko, serije -1 po vježbi, RIR 3.
 | Reverse fly (zadnja ramena) | 2 × 12–20 | 2 | 60 s |
 | Incline pregib bučicama (biceps) | 2 × 10–15 | 2 | 90 s |
 
+## Sedmica 4, Gornji dio — 17.12.
+| Vježba (mišić) | Serije × pon. | RIR | Pauza |
+|---|---|---|---|
+| Kosi potisak bučicama, klupa 30° (grudi) | 3 × 8–12 | 2 | 2 min |
+| Lat pulldown, supinirani hvat (leđa) | 3 × 8–12 | 2 | 2 min |
+| Veslanje na Hammer spravi ili sajli (leđa) | 3 × 8–12 | 2 | 2 min |
+| Arnold press (ramena) | 2 × 8–12 | 2 | 2 min |
+| Bočno podizanje jednom rukom uz sajlu (ramena) | 3 × 12–20 | 1 | 60 s |
+| Reverse fly (zadnja ramena) | 2 × 12–20 | 1 | 60 s |
+| Hammer pregib (biceps) | 2 × 8–12 | 1 | 90 s |
+| Triceps pressdown, ravna šipka (triceps) | 2 × 10–15 | 1 | 90 s |
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
