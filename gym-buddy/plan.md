@@ -169,5 +169,15 @@ Ako si nosio gajbe ili si umoran: izbaci rumunsko, serije -1 po vježbi, RIR 3.
 | Hammer pregib (biceps) | 2 × 8–12 | 1 | 90 s |
 | Triceps pressdown, ravna šipka (triceps) | 2 × 10–15 | 1 | 90 s |
 
+## Sedmica 5, Push — 21.12.
+| Vježba (mišić) | Serije × pon. | RIR | Pauza |
+|---|---|---|---|
+| Ravni potisak šipkom (grudi) | 3 × 6–8 | 2 | 2–3 min |
+| Kosi potisak Smith ili bučicama (grudi) | 3 × 8–12 | 1–2 | 2 min |
+| Cable fly odozdo prema gore ili fly bučicama (grudi) | 2 × 12–15 | 1 | 90 s |
+| Potisak iznad glave, sjedeći (ramena) | 2 × 6–10 | 2 | 2 min |
+| Bočno podizanje bučicama (ramena) | 3 × 12–20 | 1 | 60–90 s |
+| Skull crusher EZ šipka ili French press bučica (triceps) | 3 × 8–12 | 1–2 | 90 s |
+
 # Plan ishrane
 Cilj ~2300–2400 kcal, protein ~160–185 g. (detalji kad zatraži)
